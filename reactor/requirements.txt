@@ -9,7 +9,7 @@ huggingface-hub>=0.36,<1
 # Native inference imports; released MagiAttention/FA4 are built in build.run.
 torch==2.10.0
 torchvision==0.25.0
-transformers==4.57.1
+transformers==5.10.1
 diffusers==0.36.0
 accelerate==1.10.1
 safetensors==0.7.0
