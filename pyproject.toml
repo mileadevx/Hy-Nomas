@@ -30,7 +30,7 @@ dependencies = [
     "scipy==1.14.1",
     "scikit-learn==1.5.2",
     "h5py==3.12.1",
-    "pyarrow==23.0.1",
+    "pyarrow==26.0.1",
     
     # Configuration/Serialization
     "pyyaml==6.0.1",
